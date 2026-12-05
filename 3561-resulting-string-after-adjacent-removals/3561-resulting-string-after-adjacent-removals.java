@@ -1,4 +1,3 @@
-
 class Solution {
     public String resultingString(String s) {
         StringBuilder sb = new StringBuilder();
