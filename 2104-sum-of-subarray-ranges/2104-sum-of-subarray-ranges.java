@@ -8,7 +8,7 @@ class Solution {
             for(int j=i;j<n;j++){
                 mx=Math.max(mx, nums[j]);
                 mn=Math.min(mn, nums[j]);
-                sum+=(mx-mn);
+                sum+=(long)(mx-mn);
             }
         }
         return sum;
