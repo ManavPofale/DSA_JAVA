@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ManavPofale/DSA_JAVA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/ManavPofale/DSA_JAVA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ManavPofale/DSA_JAVA/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/ManavPofale/DSA_JAVA/tree/master/0012-integer-to-roman) |
@@ -723,6 +724,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ManavPofale/DSA_JAVA/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/ManavPofale/DSA_JAVA/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/ManavPofale/DSA_JAVA/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/ManavPofale/DSA_JAVA/tree/master/0326-power-of-three) |
@@ -945,6 +947,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ManavPofale/DSA_JAVA/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/ManavPofale/DSA_JAVA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ManavPofale/DSA_JAVA/tree/master/0142-linked-list-cycle-ii) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/ManavPofale/DSA_JAVA/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
