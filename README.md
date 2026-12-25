@@ -305,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/ManavPofale/DSA_JAVA/tree/master/0633-sum-of-square-numbers) |
 | [0640-solve-the-equation](https://github.com/ManavPofale/DSA_JAVA/tree/master/0640-solve-the-equation) |
 | [0650-2-keys-keyboard](https://github.com/ManavPofale/DSA_JAVA/tree/master/0650-2-keys-keyboard) |
+| [0672-bulb-switcher-ii](https://github.com/ManavPofale/DSA_JAVA/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/ManavPofale/DSA_JAVA/tree/master/0728-self-dividing-numbers) |
 | [0836-rectangle-overlap](https://github.com/ManavPofale/DSA_JAVA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/ManavPofale/DSA_JAVA/tree/master/0877-stone-game) |
@@ -586,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/ManavPofale/DSA_JAVA/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/ManavPofale/DSA_JAVA/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/ManavPofale/DSA_JAVA/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/ManavPofale/DSA_JAVA/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/ManavPofale/DSA_JAVA/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ManavPofale/DSA_JAVA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ManavPofale/DSA_JAVA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -777,6 +779,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/ManavPofale/DSA_JAVA/tree/master/0365-water-and-jug-problem) |
+| [0672-bulb-switcher-ii](https://github.com/ManavPofale/DSA_JAVA/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/ManavPofale/DSA_JAVA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ManavPofale/DSA_JAVA/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ManavPofale/DSA_JAVA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -788,6 +791,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/ManavPofale/DSA_JAVA/tree/master/0301-remove-invalid-parentheses) |
 | [0365-water-and-jug-problem](https://github.com/ManavPofale/DSA_JAVA/tree/master/0365-water-and-jug-problem) |
+| [0672-bulb-switcher-ii](https://github.com/ManavPofale/DSA_JAVA/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/ManavPofale/DSA_JAVA/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/ManavPofale/DSA_JAVA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ManavPofale/DSA_JAVA/tree/master/1267-count-servers-that-communicate) |
