@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 class Solution {
     public int maxProfit(int n, int[][] edges, int[] score) {
         // prereq[v] has bit u set if there is a directed edge u -> v
@@ -37,7 +35,6 @@ class Solution {
                 }
             }
         }
-
         return dp[totalMasks - 1];
     }
 }
